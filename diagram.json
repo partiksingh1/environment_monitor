@@ -1,0 +1,49 @@
+
+{
+  "version": 1,
+  "author": "Embedded Developer",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -100,
+      "left": 250,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -30,
+      "left": 190,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+    "type": "wokwi-pushbutton",
+    "id": "button1",
+    "top": 100,
+    "left": 250,
+    "attrs": {
+        "color": "blue"
+    }
+}
+  ],
+  "connections": [
+    ["esp:23", "r1:1", "green", []],
+    ["r1:2", "led1:A", "green", []],
+    ["led1:C", "esp:GND.1", "black", []],
+    ["button1:1.l", "esp:18", "blue", []],
+    ["button1:2.l", "esp:GND.1", "black", []]
+  ]
+}
