@@ -1,5 +1,6 @@
 #include "led_driver.h"
 
+/* Setup LED pin as output */
 esp_err_t led_driver_init(led_driver_t *led)
 {
     if (led == NULL)

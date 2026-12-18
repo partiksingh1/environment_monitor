@@ -37,13 +37,23 @@
     "attrs": {
         "color": "blue"
     }
-}
+},
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -100,
+      "left": 400,
+      "attrs": {}
+    }
   ],
   "connections": [
     ["esp:23", "r1:1", "green", []],
     ["r1:2", "led1:A", "green", []],
     ["led1:C", "esp:GND.1", "black", []],
     ["button1:1.l", "esp:18", "blue", []],
-    ["button1:2.l", "esp:GND.1", "black", []]
+    ["button1:2.l", "esp:GND.1", "black", []],
+    ["dht1:VCC", "esp:3V3", "red", []],
+    ["dht1:GND", "esp:GND.1", "black", []],
+    ["dht1:SDA", "esp:4", "yellow", []]
   ]
 }

@@ -1,6 +1,6 @@
-
 #include "button_driver.h"
 
+/* Setup button pin as input with pull-up */
 esp_err_t button_driver_init(button_driver_t *button)
 {
     if (button == NULL)
@@ -44,7 +44,7 @@ esp_err_t button_driver_is_pressed(
 
     int level = gpio_get_level(button->pin);
 
-    *pressed = (level == 0);
+    *pressed = (level == 0);   // active-low: LOW means pressed
 
     return ESP_OK;
 }

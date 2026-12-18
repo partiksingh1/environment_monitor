@@ -3,6 +3,6 @@ idf_component_register(
         "main.c"
         "led_driver.c"
         "button_driver.c"
-    INCLUDE_DIRS
+        "sensor_driver.c"    INCLUDE_DIRS
         "."
 )
